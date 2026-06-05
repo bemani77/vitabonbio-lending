@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VITABON.Bio — 니코틴 ZERO 아로마 디바이스</title>
+<meta name="description" content="비타본 바이오 V°21 — 니코틴 0%, 천연 에센셜 오일로 숨쉬는 아로마 디바이스. YOUR PATH TO LA BONNE VIE." />
+<meta property="og:title" content="VITABON.Bio — 니코틴 ZERO 아로마 디바이스" />
+<meta property="og:description" content="니코틴 0%, 천연 에센셜 오일로 숨쉬는 아로마 디바이스." />
+<meta property="og:image" content="images/flower-zero.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+:root{
+  --ink:#16170F;
+  --cream:#F6F3EA;
+  --cream-2:#EDE8D9;
+  --clover:#283D2E;
+  --clover-2:#36513C;
+  --sage:#7E9A77;
+  --mint:#C7DBBE;
+  --gold:#B28A3E;
+  --gold-soft:#C7A24E;
+  --line:rgba(22,23,15,.14);
+  --serif:'Cormorant Garamond',serif;
+  --sans:'Pretendard',-apple-system,system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--cream);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.eyebrow{
+  font-size:.72rem;letter-spacing:.34em;text-transform:uppercase;
+  font-weight:600;color:var(--gold);
+}
+.serif{font-family:var(--serif)}
+h1,h2,h3{font-weight:500;line-height:1.12;letter-spacing:-.01em}
+
+/* ---------- NAV ---------- */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:20px 32px;
+  transition:background .4s ease,padding .4s ease,box-shadow .4s ease;
+}
+nav.scrolled{
+  background:rgba(246,243,234,.86);
+  backdrop-filter:saturate(160%) blur(14px);
+  padding:13px 32px;
+  box-shadow:0 1px 0 var(--line);
+}
+.nav-logo img{height:20px;filter:brightness(0) invert(1);transition:filter .4s ease}
+nav.scrolled .nav-logo img{filter:none}
+.nav-links{display:flex;gap:34px;align-items:center}
+.nav-links a{
+  font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;
+  color:#fff;opacity:.92;transition:color .4s ease,opacity .25s ease;
+}
+nav.scrolled .nav-links a{color:var(--ink)}
+.nav-links a:hover{opacity:.6}
+.nav-right{display:flex;align-items:center;gap:20px}
+.nav-social{display:flex;gap:14px}
+.nav-social a svg{width:18px;height:18px;fill:#fff;transition:fill .4s ease,transform .2s ease}
+nav.scrolled .nav-social a svg{fill:var(--ink)}
+.nav-social a:hover svg{transform:translateY(-2px)}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:.8rem;letter-spacing:.1em;font-weight:600;text-transform:uppercase;
+  padding:12px 22px;border-radius:40px;
+  background:var(--gold);color:#fff;
+  border:1px solid var(--gold);
+  transition:background .3s ease,transform .25s ease,color .3s ease;
+}
+.btn:hover{background:transparent;color:var(--gold);transform:translateY(-1px)}
+.btn-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-light:hover{background:#fff;color:var(--clover);border-color:#fff}
+.btn-dark{background:var(--clover);border-color:var(--clover);color:#fff}
+.btn-dark:hover{background:transparent;color:var(--clover)}
+.nav-toggle{display:none}
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;min-height:100svh;
+  display:flex;align-items:center;
+  overflow:hidden;background:var(--clover);
+}
+.hero video{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;object-position:center;z-index:0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(100deg,rgba(20,28,21,.78) 0%,rgba(20,28,21,.34) 46%,rgba(20,28,21,.12) 100%),
+    linear-gradient(0deg,rgba(20,28,21,.55) 0%,transparent 40%);
+}
+.hero-inner{position:relative;z-index:2;color:#fff;padding-top:80px}
+.hero .eyebrow{color:var(--mint);margin-bottom:26px}
+.hero h1{
+  font-family:var(--serif);
+  font-size:clamp(2.9rem,7vw,6rem);
+  font-weight:500;letter-spacing:-.015em;line-height:1.04;
+}
+.hero h1 em{font-style:italic;color:var(--mint)}
+.hero p.lead{
+  margin-top:28px;max-width:30em;font-size:1.06rem;
+  color:rgba(255,255,255,.86);font-weight:300;line-height:1.85;
+}
+.hero-cta{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap}
+.hero-scroll{
+  position:absolute;bottom:30px;left:50%;transform:translateX(-50%);
+  z-index:2;color:rgba(255,255,255,.7);font-size:.66rem;letter-spacing:.3em;
+  text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:10px;
+}
+.hero-scroll span{width:1px;height:42px;background:linear-gradient(rgba(255,255,255,.7),transparent);animation:scrollpulse 2.2s ease-in-out infinite}
+@keyframes scrollpulse{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ---------- SECTION BASE ---------- */
+section{position:relative}
+.pad{padding:120px 0}
+.pad-sm{padding:90px 0}
+.center{text-align:center}
+.section-head{max-width:46em;margin:0 auto}
+.section-head.center{text-align:center;margin:0 auto}
+h2.title{font-family:var(--serif);font-size:clamp(2.1rem,4.4vw,3.5rem);margin-top:18px}
+.title em{font-style:italic;color:var(--gold)}
+.lead-text{margin-top:22px;font-size:1.05rem;color:#4a4d3e;font-weight:300;line-height:1.9}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}.reveal.d4{transition-delay:.4s}
+
+/* ---------- CONCEPT / STATS ---------- */
+.concept{background:var(--cream)}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:0;
+  margin-top:70px;border-top:1px solid var(--line);
+}
+.stat{padding:46px 30px;border-right:1px solid var(--line);text-align:center}
+.stat:last-child{border-right:none}
+.stat .num{font-family:var(--serif);font-size:3.4rem;line-height:1;color:var(--clover)}
+.stat .num small{font-size:1.3rem;color:var(--gold)}
+.stat .k{margin-top:14px;font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.stat .d{margin-top:8px;color:#5b5e4c;font-size:.94rem}
+
+/* feature trio */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:72px}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:40px 34px;
+  transition:transform .4s ease,box-shadow .4s ease;
+}
+.feature:hover{transform:translateY(-6px);box-shadow:0 24px 50px -28px rgba(40,61,46,.4)}
+.feature .ic{width:46px;height:46px;color:var(--clover);margin-bottom:24px}
+.feature .ic svg{width:100%;height:100%;stroke:var(--clover);fill:none;stroke-width:1.4}
+.feature h3{font-size:1.18rem;margin-bottom:12px}
+.feature p{font-size:.95rem;color:#5b5e4c;font-weight:300}
+
+/* ---------- SPLIT BLOCK ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:0}
+.split.rev .split-media{order:2}
+.split-media{position:relative;overflow:hidden;min-height:560px}
+.split-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s ease}
+.split-media:hover img{transform:scale(1.05)}
+.split-text{padding:80px clamp(36px,6vw,90px)}
+.split-text .lead-text{color:inherit;opacity:.86}
+
+/* dark story */
+.story{background:var(--clover);color:#fff}
+.story .eyebrow{color:var(--mint)}
+.story .title em{color:var(--gold-soft)}
+.story .lead-text{color:rgba(255,255,255,.82)}
+.story-quote{
+  font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,3vw,2.4rem);
+  line-height:1.3;color:#fff;margin-top:6px;
+}
+
+/* ---------- V21 NAMING ---------- */
+.naming{background:var(--cream-2)}
+.name-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:64px}
+.name-card{text-align:center;padding:46px 28px;background:var(--cream);border-radius:18px;border:1px solid var(--line)}
+.name-card .glyph{font-family:var(--serif);font-size:4.6rem;line-height:1;color:var(--clover);font-style:italic}
+.name-card .label{margin-top:16px;font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.name-card h3{font-size:1.16rem;margin-top:10px}
+.name-card p{margin-top:10px;font-size:.92rem;color:#5b5e4c;font-weight:300}
+
+/* ---------- FLAVORS ---------- */
+.flavors{background:var(--cream)}
+.flavor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.flavor{
+  display:flex;align-items:center;gap:16px;padding:20px 24px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);transition:transform .3s ease,border-color .3s ease;
+}
+.flavor:hover{transform:translateY(-3px);border-color:var(--sage)}
+.flavor .dot{width:26px;height:26px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.flavor .fn{font-weight:600;font-size:1rem}
+.flavor .fd{font-size:.82rem;color:#7a7c6a;font-weight:300}
+.zero-badge{
+  display:inline-flex;align-items:center;gap:7px;font-size:.7rem;letter-spacing:.18em;
+  text-transform:uppercase;font-weight:700;color:var(--clover);
+  border:1px solid var(--sage);border-radius:30px;padding:6px 14px;margin-left:auto;
+}
+
+/* ---------- INGREDIENTS ---------- */
+.ingredients{background:var(--clover);color:#fff}
+.ingredients .eyebrow{color:var(--mint)}
+.ing-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:60px}
+.ing{padding:34px 26px;border:1px solid rgba(255,255,255,.16);border-radius:16px;background:rgba(255,255,255,.03)}
+.ing h3{font-family:var(--serif);font-style:italic;font-size:1.7rem;color:var(--mint)}
+.ing .ko{font-size:.95rem;font-weight:600;margin-top:4px}
+.ing p{font-size:.88rem;color:rgba(255,255,255,.66);font-weight:300;margin-top:10px}
+
+/* ---------- GALLERY ---------- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.gallery a{position:relative;overflow:hidden;aspect-ratio:1/1.15}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease,filter .6s ease}
+.gallery a:hover img{transform:scale(1.07)}
+
+/* ---------- STORE ---------- */
+.store{background:var(--cream-2)}
+.store-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 40px;margin-top:54px}
+.store-item{display:flex;gap:18px;padding:20px 4px;border-bottom:1px solid var(--line)}
+.store-item .idx{font-family:var(--serif);font-size:1.3rem;color:var(--gold);min-width:34px}
+.store-item .sn{font-weight:600;font-size:1.02rem}
+.store-item .sa{font-size:.88rem;color:#6c6e5c;font-weight:300;margin-top:2px}
+.store-cta{margin-top:50px;text-align:center}
+
+/* ---------- FOOTER ---------- */
+footer{background:var(--clover);color:rgba(255,255,255,.7)}
+.foot-cta{text-align:center;padding:110px 0 90px;border-bottom:1px solid rgba(255,255,255,.12)}
+.foot-cta h2{font-family:var(--serif);font-size:clamp(2.2rem,5vw,4rem);color:#fff}
+.foot-cta h2 em{font-style:italic;color:var(--gold-soft)}
+.foot-cta p{margin-top:20px;color:rgba(255,255,255,.7);font-weight:300;max-width:30em;margin-left:auto;margin-right:auto}
+.foot-cta .hero-cta{justify-content:center;margin-top:38px}
+.foot-main{padding:64px 0 40px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.foot-logo img{height:22px;filter:brightness(0) invert(1);margin-bottom:20px}
+.foot-main p{font-size:.9rem;font-weight:300;line-height:1.9}
+.foot-col h4{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mint);margin-bottom:18px;font-weight:600}
+.foot-col a{display:block;font-size:.92rem;margin-bottom:11px;font-weight:300;opacity:.82;transition:opacity .2s}
+.foot-col a:hover{opacity:1}
+.foot-social{display:flex;gap:16px;margin-top:8px}
+.foot-social a{width:40px;height:40px;border:1px solid rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .3s,border-color .3s}
+.foot-social a:hover{background:#fff;border-color:#fff}
+.foot-social svg{width:18px;height:18px;fill:#fff;transition:fill .3s}
+.foot-social a:hover svg{fill:var(--clover)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding:24px 0;font-size:.78rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;opacity:.66}
+.disclaimer{font-size:.76rem;color:rgba(255,255,255,.45);max-width:60em;margin-top:14px;font-weight:300;line-height:1.7}
+
+/* ---------- RESPONSIVE ---------- */
+@media(max-width:960px){
+  .features,.stats,.name-grid,.ing-grid,.flavor-grid{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .foot-main{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .split.rev .split-media{order:0}
+  .split-media{min-height:380px}
+  .split-text{padding:60px 28px}
+}
+@media(max-width:680px){
+  .nav-links{
+    position:fixed;inset:0;background:var(--clover);flex-direction:column;justify-content:center;
+    gap:30px;transform:translateX(100%);transition:transform .45s ease;z-index:90;
+  }
+  .nav-links.open{transform:none}
+  .nav-links a{color:#fff!important;font-size:1.1rem}
+  .nav-toggle{display:flex;flex-direction:column;gap:5px;z-index:95;background:none;border:none;cursor:pointer;padding:6px}
+  .nav-toggle span{width:24px;height:2px;background:#fff;transition:.3s}
+  nav.scrolled .nav-toggle span{background:var(--ink)}
+  .nav-toggle.open span{background:#fff}
+  .nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .nav-toggle.open span:nth-child(2){opacity:0}
+  .nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .nav-social{display:none}
+  .stats,.features,.name-grid,.ing-grid,.flavor-grid,.store-grid{grid-template-columns:1fr}
+  .stat{border-right:none;border-bottom:1px solid var(--line)}
+  .pad{padding:78px 0}
+  .hero h1{font-size:clamp(2.4rem,11vw,3.4rem)}
+  .foot-main{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#top" class="nav-logo"><img src="images/logo.png" alt="VITABON.Bio" /></a>
+  <div class="nav-links" id="navlinks">
+    <a href="#concept">아로마 디바이스</a>
+    <a href="#story">브랜드 스토리</a>
+    <a href="#products">제품</a>
+    <a href="#flavors">플레이버</a>
+    <a href="#store">매장 찾기</a>
+  </div>
+  <div class="nav-right">
+    <div class="nav-social">
+      <a href="https://www.instagram.com/vitabonbio_official/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.12 1.38C1.36 2.67.95 3.34.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.72 1.47 1.38 2.13.66.66 1.33 1.07 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.8-.31 1.47-.72 2.13-1.38.66-.66 1.07-1.33 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.12A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4Zm6.41-10.4a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44Z"/></svg>
+      </a>
+      <a href="https://x.com/vitabonbio" target="_blank" rel="noopener" aria-label="X">
+        <svg viewBox="0 0 24 24"><path d="M18.9 1.5h3.68l-8.04 9.19L24 22.5h-7.41l-5.8-7.58-6.64 7.58H.46l8.6-9.83L0 1.5h7.6l5.24 6.93ZM17.6 20.3h2.04L6.49 3.6H4.3Z"/></svg>
+      </a>
+    </div>
+    <a href="https://vitabonbio.com/" target="_blank" rel="noopener" class="btn">구매하기</a>
+  </div>
+  <button class="nav-toggle" id="navtoggle" aria-label="메뉴"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <video autoplay muted loop playsinline poster="images/poster.jpg">
+    <source src="video/video_web_6s.mp4" type="video/mp4" />
+  </video>
+  <div class="wrap hero-inner">
+    <p class="eyebrow reveal in">Nicotine Zero · Aroma Device</p>
+    <h1 class="reveal in d1">니코틴은 비우고,<br /><em>향(香)</em>으로 숨쉬다</h1>
+    <!-- <h1 class="reveal in d1"><em>향(香)</em>으로 숨쉬다</h1> -->
+    <p class="lead reveal in d2">
+      VITABON V°21 — 천연 에센셜 오일로 완성한 니코틴 0% 아로마 디바이스.
+      깊게 들이마시는 한 모금의 향기가 긴장을 풀어주고, 새로운 에너지를 선사합니다.
+    </p>
+    <div class="hero-cta reveal in d3">
+      <a href="#products" class="btn btn-light">제품 살펴보기</a>
+      <a href="#story" class="btn" style="background:transparent;border-color:rgba(255,255,255,.5);color:#fff">브랜드 스토리</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><span></span>Scroll</div>
+</header>
+
+<!-- CONCEPT -->
+<section class="concept pad" id="concept">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">What is Aroma Device</p>
+      <h2 class="title">담배가 아닌, <em>아로마 디바이스</em></h2>
+      <p class="lead-text">
+        비타본 바이오는 니코틴을 덜어내고 향(香) 본연에 집중했습니다.
+        관동화·오미자·베르가못을 중심으로 한 천연 에센셜 오일이
+        매 호흡을 하나의 아로마테라피로 바꿔 놓습니다.
+        담배의 습관은 그대로, 몸에 더하는 것은 자연의 향뿐입니다.
+      </p>
+    </div>
+
+    <div class="stats reveal">
+      <div class="stat">
+        <div class="num">0<small>%</small></div>
+        <div class="k">Nicotine</div>
+        <div class="d">니코틴·타르 무첨가</div>
+      </div>
+      <div class="stat">
+        <div class="num">1,200<small>회</small></div>
+        <div class="k">Puffs</div>
+        <div class="d">한 기기로 충분한 사용량</div>
+      </div>
+      <div class="stat">
+        <div class="num">900<small>mAh</small></div>
+        <div class="k">Battery</div>
+        <div class="d">하루를 함께하는 지속력</div>
+      </div>
+    </div>
+
+    <div class="features">
+      <div class="feature reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3C9 7 6 9.5 6 13a6 6 0 0 0 12 0c0-3.5-3-6-6-10Z"/><path d="M12 21v-6"/></svg></div>
+        <h3>니코틴 ZERO</h3>
+        <p>중독 성분 없이 향만 남겼습니다. 니코틴과 타르를 뺀 깨끗한 흡입 경험.</p>
+      </div>
+      <div class="feature reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2c2 3 5 4 5 8a5 5 0 0 1-10 0c0-4 3-5 5-8Z"/><circle cx="12" cy="12" r="1.5"/></svg></div>
+        <h3>천연 에센셜 오일</h3>
+        <p>관동화·오미자·베르가못을 5년간 무균 저온 발효해 얻은 순수한 아로마.</p>
+      </div>
+      <div class="feature reveal d3">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-7 4 14 2-7h6"/></svg></div>
+        <h3>아로마테라피</h3>
+        <p>한 모금의 향이 긴장을 풀고 호흡을 다듬습니다. 담배가 아닌, 호흡의 휴식.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="split">
+    <div class="split-media reveal"><img src="images/premium.jpg" alt="VITABON.Bio" /></div>
+    <div class="split-text">
+      <p class="eyebrow reveal">Brand Story</p>
+      <h2 class="title reveal d1" style="color:#fff">Your path to<br /><em>La Bonne Vie</em></h2>
+      <p class="lead-text reveal d2">
+        VITABON은 프랑스어 ‘La Bonne Vie(좋은 삶)’의 VITA와 BON을 담은 이름,
+        곧 <strong style="color:#fff;font-weight:600">‘행복한 삶’</strong>을 의미합니다.
+        우리는 더 밝고 균형 잡힌 하루로 당신을 안내합니다.
+      </p>
+      <p class="story-quote reveal d3">“깊게 들이마시는 한 모금의 향기는 긴장을 풀어주고, 새로운 에너지를 선사합니다.”</p>
+    </div>
+  </div>
+</section>
+
+<!-- V21 NAMING -->
+<section class="naming pad" id="v21">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">The Meaning of V°21</p>
+      <h2 class="title">이름에 담은 <em>철학</em></h2>
+      <p class="lead-text">제품명 V°21에는 삶을 바꾸는 세 가지 약속이 새겨져 있습니다.</p>
+    </div>
+    <div class="name-grid">
+      <div class="name-card reveal d1">
+        <div class="glyph">V</div>
+        <div class="label">Value</div>
+        <h3>가치를 더하다</h3>
+        <p>매일의 호흡에 소중한 가치를 더하는 것에서 시작합니다.</p>
+      </div>
+      <div class="name-card reveal d2">
+        <div class="glyph">°</div>
+        <div class="label">Degree</div>
+        <h3>온도와 변화</h3>
+        <p>온도와 공간의 변화처럼, 삶에 새로운 방향을 선사합니다.</p>
+      </div>
+      <div class="name-card reveal d3">
+        <div class="glyph">21</div>
+        <div class="label">21 Days</div>
+        <h3>21일의 습관</h3>
+        <p>새로운 습관과 더 나은 나를 만드는 데 필요한 21일.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT: FLOWER ZERO -->
+<section id="products">
+  <div class="split rev">
+    <div class="split-media reveal"><img src="images/flower-zero.jpg" alt="V°21 FLOWER ZERO" /></div>
+    <div class="split-text">
+      <p class="eyebrow reveal">Signature · Flower Zero</p>
+      <h2 class="title reveal d1">V°21 <em>FLOWER ZERO</em></h2>
+      <p class="lead-text reveal d2">
+        니코틴을 덜어내고 플라워 에센셜 오일 본연의 향에 집중했습니다.
+        관동화·오미자·베르가못 위에 로즈·캐모마일·자스민을 더해,
+        과하지 않고 투명한 플로럴 아로마를 완성했습니다.
+      </p>
+      <div class="flavor-grid reveal d3" style="grid-template-columns:1fr;margin-top:34px;gap:12px">
+        <div class="flavor"><span class="dot" style="background:#E9C6CE"></span><div><div class="fn">ZERO ROSE</div><div class="fd">우아하게 피어나는 장미</div></div><span class="zero-badge">Nicotine 0%</span></div>
+        <div class="flavor"><span class="dot" style="background:#EDE3B8"></span><div><div class="fn">ZERO CHAMOMILE</div><div class="fd">포근하게 감싸는 캐모마일</div></div><span class="zero-badge">Nicotine 0%</span></div>
+        <div class="flavor"><span class="dot" style="background:#F3EFE2"></span><div><div class="fn">ZERO JASMINE</div><div class="fd">맑고 투명한 자스민</div></div><span class="zero-badge">Nicotine 0%</span></div>
+      </div>
+      <a href="https://vitabonbio.com/" target="_blank" rel="noopener" class="btn btn-dark reveal d4" style="margin-top:34px">FLOWER ZERO 구매</a>
+    </div>
+  </div>
+</section>
+
+<!-- FLAVORS / V21 ZERO LINEUP -->
+<section class="flavors pad" id="flavors">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">V°21 Zero Lineup</p>
+      <h2 class="title">여섯 가지 <em>아로마</em></h2>
+      <p class="lead-text">순수한 아로마테라피의 시작, V°21 ZERO 허브 베이퍼. 취향에 따라 고르는 6가지 향.</p>
+    </div>
+    <div class="flavor-grid">
+      <div class="flavor reveal d1"><span class="dot" style="background:#E8E3A8"></span><div><div class="fn">Mango</div><div class="fd">달콤하게 익은 망고</div></div></div>
+      <div class="flavor reveal d1"><span class="dot" style="background:#F2D6D2"></span><div><div class="fn">Peach Ice</div><div class="fd">시원한 복숭아</div></div></div>
+      <div class="flavor reveal d2"><span class="dot" style="background:#BFE0C2"></span><div><div class="fn">Aloe Vera</div><div class="fd">청량한 알로에·청포도</div></div></div>
+      <div class="flavor reveal d2"><span class="dot" style="background:#C9D8EC"></span><div><div class="fn">Shine Berry</div><div class="fd">상큼한 블루베리</div></div></div>
+      <div class="flavor reveal d3"><span class="dot" style="background:#C7A878"></span><div><div class="fn">Turkish Tobacco</div><div class="fd">부드러운 타바코</div></div></div>
+      <div class="flavor reveal d3"><span class="dot" style="background:#E4A8AE"></span><div><div class="fn">Strawberry</div><div class="fd">싱그러운 딸기</div></div></div>
+    </div>
+    <div class="center" style="margin-top:56px">
+      <img class="reveal" src="images/lineup.jpg" alt="V°21 ZERO 전체 라인업" style="border-radius:20px;margin:0 auto;max-width:880px;width:100%" />
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENTS -->
+<section class="ingredients pad" id="ingredients">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Natural Essentials</p>
+      <h2 class="title" style="color:#fff">5년의 시간이 빚은 <em>아로마</em></h2>
+      <p class="lead-text" style="color:rgba(255,255,255,.8)">
+        자연에서 얻은 약용 식물의 정수를 5년간 무균 저온 발효해 향을 깨웁니다.
+        시간과 변화 — 비타본의 시그니처, 클로버 그린의 철학입니다.
+      </p>
+    </div>
+    <div class="ing-grid">
+      <div class="ing reveal d1"><h3>Tussilago</h3><div class="ko">관동화</div><p>따뜻하고 깊은 베이스를 만드는 약용 꽃.</p></div>
+      <div class="ing reveal d2"><h3>Schisandra</h3><div class="ko">오미자</div><p>다섯 가지 맛, 균형 잡힌 향의 중심.</p></div>
+      <div class="ing reveal d3"><h3>Bergamot</h3><div class="ko">베르가못</div><p>맑고 산뜻한 시트러스 탑 노트.</p></div>
+      <div class="ing reveal d4"><h3>Astragalus</h3><div class="ko">황기 · 구기자</div><p>부드러운 잔향으로 향을 오래 지킵니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery reveal">
+  <a href="#products"><img src="images/floral.jpg" alt="" /></a>
+  <a href="#products"><img src="images/device.jpg" alt="" /></a>
+  <a href="#flavors"><img src="images/cap.jpg" alt="" /></a>
+  <a href="#story"><img src="images/mood.jpg" alt="" /></a>
+</section>
+
+<!-- STORE -->
+<section class="store pad" id="store">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <p class="eyebrow">Find a Store</p>
+      <h2 class="title">가까운 곳에서 <em>만나보세요</em></h2>
+      <p class="lead-text">전국 오프라인 매장에서 V°21을 직접 경험할 수 있습니다.</p>
+    </div>
+    <div class="store-grid">
+      <div class="store-item reveal d1"><span class="idx">01</span><div><div class="sn">전자담배성지</div><div class="sa">서울 영등포구 영중로16, 1층</div></div></div>
+      <div class="store-item reveal d1"><span class="idx">02</span><div><div class="sn">원더베이프 전자담배</div><div class="sa">서울 강남구 테헤란로4길46 쌍용플래티넘밸류 1층 아케이드 114</div></div></div>
+      <div class="store-item reveal d2"><span class="idx">03</span><div><div class="sn">베이프스트릿</div><div class="sa">서울 강남구 강남대로438 스타플렉스 2F 212호</div></div></div>
+      <div class="store-item reveal d2"><span class="idx">04</span><div><div class="sn">굿데이전자담배</div><div class="sa">경기 광주시 태봉로43번길10, 1층 110호</div></div></div>
+      <div class="store-item reveal d3"><span class="idx">05</span><div><div class="sn">뉴턴전자담배 수영점</div><div class="sa">부산 수영구 수영로741번길61</div></div></div>
+      <div class="store-item reveal d3"><span class="idx">06</span><div><div class="sn">원베이프 효천점</div><div class="sa">광주 남구 효천중앙로66, 1층</div></div></div>
+      <div class="store-item reveal d4"><span class="idx">07</span><div><div class="sn">베이프디토</div><div class="sa">인천 연수구 송도동29-8</div></div></div>
+      <div class="store-item reveal d4"><span class="idx">08</span><div><div class="sn">위베이프 광주전자담배24시</div><div class="sa">광주 서구 운천로201-1, 1층</div></div></div>
+    </div>
+    <div class="store-cta">
+      <a href="https://vitabonbio.com/244" target="_blank" rel="noopener" class="btn btn-dark">전국 매장 전체 보기</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-cta wrap">
+    <p class="eyebrow reveal" style="color:var(--mint)">Breathe Fresh</p>
+    <h2 class="reveal d1">오늘, <em>좋은 삶</em>을 호흡하다</h2>
+    <p class="reveal d2">니코틴 없이 향으로 채우는 한 모금. 지금 VITABON V°21을 만나보세요.</p>
+    <div class="hero-cta reveal d3">
+      <a href="https://vitabonbio.com/" target="_blank" rel="noopener" class="btn btn-light">지금 구매하기</a>
+      <a href="https://vitabonbio.com/168" target="_blank" rel="noopener" class="btn" style="background:transparent;border-color:rgba(255,255,255,.5);color:#fff">브랜드 더보기</a>
+    </div>
+  </div>
+
+  <div class="foot-main wrap">
+    <div class="foot-col">
+      <div class="foot-logo"><img src="images/logo.png" alt="VITABON.Bio" /></div>
+      <p>
+        비타본바이오 주식회사 · 대표 임보민<br />
+        서울특별시 강남구 · 사업자등록번호 864-88-02230<br />
+        CS@vitabonbio.com · Fax 02-785-2399
+      </p>
+      <div class="foot-social">
+        <a href="https://www.instagram.com/vitabonbio_official/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.12 1.38C1.36 2.67.95 3.34.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.8.72 1.47 1.38 2.13.66.66 1.33 1.07 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.8-.31 1.47-.72 2.13-1.38.66-.66 1.07-1.33 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.12A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84Zm0 10.16A4 4 0 1 1 16 12a4 4 0 0 1-4 4Zm6.41-10.4a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44Z"/></svg>
+        </a>
+        <a href="https://x.com/vitabonbio" target="_blank" rel="noopener" aria-label="X">
+          <svg viewBox="0 0 24 24"><path d="M18.9 1.5h3.68l-8.04 9.19L24 22.5h-7.41l-5.8-7.58-6.64 7.58H.46l8.6-9.83L0 1.5h7.6l5.24 6.93ZM17.6 20.3h2.04L6.49 3.6H4.3Z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Explore</h4>
+      <a href="#concept">아로마 디바이스</a>
+      <a href="#story">브랜드 스토리</a>
+      <a href="#products">FLOWER ZERO</a>
+      <a href="#flavors">플레이버</a>
+      <a href="#store">매장 찾기</a>
+    </div>
+    <div class="foot-col">
+      <h4>Shop</h4>
+      <a href="https://vitabonbio.com/" target="_blank" rel="noopener">공식 스토어</a>
+      <a href="https://vitabonbio.com/168" target="_blank" rel="noopener">ABOUT</a>
+      <a href="https://vitabonbio.com/244" target="_blank" rel="noopener">전국 매장</a>
+      <a href="https://www.instagram.com/vitabonbio_official/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <p class="disclaimer">
+      ※ 본 제품은 니코틴이 포함되어 있지 않은 향(아로마) 디바이스입니다. 흡연 욕구를 충족하기 위한 목적의 제품이 아니며,
+      금연 보조 또는 의약적 효능을 보증하지 않습니다. 만 19세 미만 청소년에게 판매하지 않습니다.
+    </p>
+  </div>
+
+  <div class="foot-bottom wrap">
+    <span>© 2026 VITABONBIO Co., Ltd. All rights reserved.</span>
+    <span>YOUR PATH TO LA BONNE VIE</span>
+  </div>
+</footer>
+
+<script>
+// nav scroll state
+const nav=document.getElementById('nav');
+const onScroll=()=>nav.classList.toggle('scrolled',window.scrollY>40);
+onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+// mobile menu
+const toggle=document.getElementById('navtoggle');
+const links=document.getElementById('navlinks');
+toggle.addEventListener('click',()=>{toggle.classList.toggle('open');links.classList.toggle('open')});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{toggle.classList.remove('open');links.classList.remove('open')}));
+
+// reveal on scroll
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+},{threshold:.16,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
